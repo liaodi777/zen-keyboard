@@ -17,6 +17,8 @@ manifest:
       url-base: https://github.com/kumamuk-git
     - name: badjeff
       url-base: https://github.com/badjeff
+    - name: ssbb
+      url-base: https://github.com/ssbb
   projects:
     - name: zmk
       remote: e24-gh
@@ -40,6 +42,12 @@ manifest:
       revision: main
     - name: zmk-scroll-snap
       remote: kot149
+      revision: v1
+    - name: zmk-mouse-gesture
+      remote: kot149
+      revision: v1
+    - name: zmk-listeners
+      remote: ssbb
       revision: v1
   self:
     path: config
